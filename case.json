@@ -1,0 +1,6 @@
+{
+  "title": "The last train",
+  "evidence": [
+    {"id":"platform-log","kind":"document","file":"platform-log.txt"}
+  ]
+}
